@@ -1,5 +1,26 @@
 [
   {
+    "id": "reel-whatsapp-no-para-2026-11-30",
+    "fecha": "2026-11-30",
+    "tipo": "Reel",
+    "titulo": "El WhatsApp no para (v3, Reel de prueba)",
+    "archivo": "reels/2026-12-whatsapp-no-para/salida/whatsapp-no-para-v3.mp4 · subir entre 7 y 9 a. m. (hora de Cuba)",
+    "bloques": [
+      {
+        "nombre": "Texto de la publicación",
+        "texto": "¿Cuántas veces sonó hoy tu WhatsApp mientras hacías una uña? 📱\nCon Reservas Roma tus clientas reservan solas desde tu enlace: eligen servicio, día y hora, y dejan su anticipo. A ti solo te llega el aviso.\nComenta AGENDA y te mando cómo empezar. 💗"
+      },
+      {
+        "nombre": "Hashtags",
+        "texto": "#RservasRoma #manicura #uñas #salondebelleza #nailscuba #emprendedorascuba #agendadigital #cuba"
+      },
+      {
+        "nombre": "Respuesta por mensaje a quien comente AGENDA",
+        "texto": "¡Hola! 💗 Con Reservas Roma tus clientas reservan solas desde tu enlace: eligen servicio, día y hora y dejan su anticipo, y a ti solo te llega el aviso. ¿Me dices el nombre de tu salón y qué servicios haces? Te lo dejo listo para empezar."
+      }
+    ]
+  },
+  {
     "id": "wa-actualizacion-anticipo-descuento-mensajes-2026-11-26",
     "fecha": "2026-11-26",
     "tipo": "WhatsApp",
