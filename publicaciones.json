@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-lr-distribuidoras-cuba-2026-12-23",
+    "fecha": "2026-12-23",
+    "tipo": "Reel",
+    "titulo": "LR Pro Line: ¿Dónde comprar en Cuba? (distribuidoras por provincia)",
+    "archivo": "Video aún sin montar: faltan las tomas. Irá en reels/2026-12-lr-provincias/salida/",
+    "bloques": [
+      {
+        "nombre": "Texto de la publicación",
+        "texto": "¿Buscas LR Pro Line en Cuba? 🇨🇺💅\nYa hay distribuidora en:\n📍 Artemisa\n📍 La Habana\n📍 Matanzas (preventa)\n📍 Camagüey\n📍 Las Tunas (preventa)\n📍 Holguín\nEntra en lrprolinecuba.com, elige tu provincia, mira los productos y precios, y haz tu pedido.\n¿No está la tuya? Escríbela aquí abajo 👇"
+      },
+      {
+        "nombre": "Hashtags",
+        "texto": "#LRProLine #uñascuba #nailscuba #manicuristascuba #manicura #uñas #buildergel #productosparauñas"
+      },
+      {
+        "nombre": "Primer comentario",
+        "texto": "Busca tu provincia aquí 👉 https://lrprolinecuba.com/?fuente=instagram\n¿De qué provincia nos ves? Te leo 💗"
+      },
+      {
+        "nombre": "Enlace para la biografía",
+        "texto": "https://lrprolinecuba.com/?fuente=instagram"
+      },
+      {
+        "nombre": "Respuesta: ¿cómo pido?",
+        "texto": "Entra en lrprolinecuba.com, elige tu provincia y haz tu pedido en la tienda de tu distribuidora 💗"
+      },
+      {
+        "nombre": "Respuesta: su provincia no está",
+        "texto": "Todavía no tenemos distribuidora en tu provincia, pero gracias por decirlo: así sabemos dónde hace falta 💗"
+      }
+    ]
+  },
+  {
     "id": "reel-cuanto-cuesta-2026-12-22",
     "fecha": "2026-12-22",
     "tipo": "Reel",
