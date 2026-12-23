@@ -1,5 +1,26 @@
 [
   {
+    "id": "reel-video-organico-2026-12-23",
+    "fecha": "2026-12-23",
+    "tipo": "Reel",
+    "titulo": "Que no parezca un anuncio (para distribuidoras y manicuristas)",
+    "archivo": "reels/2026-12-video-organico/salida/video-organico-v1-ligero.mp4",
+    "bloques": [
+      {
+        "nombre": "Texto de la publicación",
+        "texto": "La gente se queda cuando ve unas manos trabajando 💅\nSeas distribuidora o manicurista: el problema, tus manos, tu experiencia y una pregunta. Cuatro planos y listo.\n¿Qué producto vas a grabar primero? 👇\nLR Pro Line es marca aliada de RservasRoma."
+      },
+      {
+        "nombre": "Hashtags",
+        "texto": "#manicuristascubanas #unascuba #manicuristas #nailtech #uñasengel #buildergel #distribuidoras #emprendedorascubanas #reelstips #rservasroma"
+      },
+      {
+        "nombre": "Primer comentario",
+        "texto": "Y cuando tu video te traiga clientas, que reserven solas 👉 https://tusalon.github.io/HouseofRservasRoma/?fuente=ig-reel-video-organico"
+      }
+    ]
+  },
+  {
     "id": "reel-lr-distribuidoras-cuba-2026-12-23",
     "fecha": "2026-12-23",
     "tipo": "Reel",
