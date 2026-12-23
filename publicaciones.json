@@ -1,4 +1,37 @@
 [
+ {
+  "id": "reel-quien-te-hace-ese-precio-2026-12-23",
+  "fecha": "2026-12-23",
+  "tipo": "Reel",
+  "titulo": "Frutinovela 2: ¿Quién te hace ese precio? (RservasRoma + LR Pro Line)",
+  "archivo": "reels/2026-12-frutinovela-cap2-precio/salida/quien-te-hace-ese-precio-v1-ligero.mp4",
+  "bloques": [
+   {
+    "nombre": "Texto de la publicación",
+    "texto": "Mango pensó que era otro hombre. Y era su agenda 😂\nSi tienes tu salón en Cuba con RservasRoma al día, tu app te da un código con 5 % extra en LR Pro Line. Se suma al 10 % del código de tu distribuidora: de $100, pagas $85.\nNo aplica a Staleks.\n¿Tú eres Fresita o Piña? 👇\nLR Pro Line es marca aliada de RservasRoma. Video hecho con IA."
+   },
+   {
+    "nombre": "Hashtags",
+    "texto": "#frutinovela #frutinovelas #manicuristascuba #uñascuba #nailscuba #manicurista #buildergel #LRProLine #RservasRoma #emprendedorascuba"
+   },
+   {
+    "nombre": "Primer comentario",
+    "texto": "¿Ya tienes RservasRoma? En tu panel toca «Comprar productos LR Pro Line» y copia tu código 💅\n¿Todavía no? Conócela aquí 👉 https://tusalon.github.io/HouseofRservasRoma/?fuente=ig-reel-quien-te-hace-ese-precio\nLas tiendas, por provincia 👉 https://lrprolinecuba.com/?fuente=instagram"
+   },
+   {
+    "nombre": "Respuesta: ¿cómo consigo el 5 %?",
+    "texto": "Es para salones de Cuba con RservasRoma al día 💗 En tu panel toca «Comprar productos LR Pro Line», copia tu código y ponlo al pedir. Haz el pedido con el WhatsApp de tu salón, porque el código va unido a ese número."
+   },
+   {
+    "nombre": "Respuesta: ¿y el código del 10 %?",
+    "texto": "Ese te lo da la distribuidora de tu provincia 💗 Entra en lrprolinecuba.com, elige tu provincia y escríbele."
+   },
+   {
+    "nombre": "Respuesta: no uso RservasRoma",
+    "texto": "Con el código de tu distribuidora ya tienes el 10 % 💗 El 5 % extra es para quienes llevan su agenda con RservasRoma."
+   }
+  ]
+ },
   {
     "id": "reel-video-organico-2026-12-23",
     "fecha": "2026-12-23",
