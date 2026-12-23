@@ -1,5 +1,26 @@
 [
   {
+    "id": "reel-cuanto-cuesta-2026-12-22",
+    "fecha": "2026-12-22",
+    "tipo": "Reel",
+    "titulo": "Conoce más 1: ¿Cuánto cuesta este diseño?",
+    "archivo": "reels/2026-12-conoce-mas/ep-01-catalogo/salida/cuanto-cuesta-v1-ligero.mp4",
+    "bloques": [
+      {
+        "nombre": "Texto de la publicación",
+        "texto": "¿Cuántas veces te preguntaron hoy «¿cuánto cuesta este diseño?»? 💅\nPon tus trabajos en el catálogo de tu app: tu clienta ve la foto, mira los precios y pide su cita ahí mismo.\nLas pantallas son de Nails Gretel; la historia de Mónica es un ejemplo.\n¿Cuál es la pregunta que más te repiten? Te leo 👇"
+      },
+      {
+        "nombre": "Hashtags",
+        "texto": "#RservasRoma #manicura #uñas #nailscuba #salondebelleza #manicuristas #emprendedorascuba #diseñodeuñas"
+      },
+      {
+        "nombre": "Primer comentario",
+        "texto": "Conoce más aquí 👉 https://tusalon.github.io/HouseofRservasRoma/?fuente=ig-reel-catalogo\nSi ya tienes tu app, entra a tu panel → Catálogo y sube tu primera foto."
+      }
+    ]
+  },
+  {
     "id": "reel-whatsapp-no-para-2026-11-30",
     "fecha": "2026-11-30",
     "tipo": "Reel",
