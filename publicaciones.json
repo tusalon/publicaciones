@@ -1,4 +1,25 @@
 [
+  {
+    "id": "reel-ficha-de-costo-unas-en-gel-2027-01-01",
+    "fecha": "2027-01-01",
+    "tipo": "Reel",
+    "titulo": "Acompáñame a hacer la ficha de costo: uñas en gel",
+    "archivo": "reels/2027-01-ficha-costo/salida/ficha-de-costo-v1.mp4",
+    "bloques": [
+      {
+        "nombre": "Texto de la publicación",
+        "texto": "Cobré 2,500 por unas uñas en gel. ¿Sabes cuánto me quedó? 👀\nAcompáñame a hacer la ficha de costo: lo que cobras, lo que usas y lo que pagas al mes.\nCon solo 200 más, el servicio llega a la meta.\nRomaFinanzas está incluida en RservasRoma 💗\n¿Qué servicio calculamos ahora? Te leo 👇"
+      },
+      {
+        "nombre": "Hashtags",
+        "texto": "#manicuristascuba #uñascuba #fichadecosto #emprendedorascuba #RservasRoma"
+      },
+      {
+        "nombre": "Primer comentario",
+        "texto": "¿Ya tienes RservasRoma? Entra a RomaFinanzas y haz la ficha de tu servicio más pedido 💅\n¿Todavía no? Conócela aquí 👉 https://tusalon.github.io/HouseofRservasRoma/?fuente=ig-reel-ficha-de-costo\nLos números del video son de ejemplo: pon los tuyos."
+      }
+    ]
+  },
  {
   "id": "reel-quien-te-hace-ese-precio-2026-12-23",
   "fecha": "2026-12-23",
